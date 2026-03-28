@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial-scale-1.0">
+    <title>Form Minat Bakat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="main_content">
+        <div class="form_box">
+            <div class="form_title">
+                Survei Minat Bakat
+            </div>
+            <div class="from_content">
+                <div class="separator"></div>
+                <label class="form_label">Nama</label>
+                <input type="text" name="nama" class="form_textbox_short">
+                <div class="separator"></div>
+
+                <label class="form_label">Email</label>
+                <input type="text" name="email" class="form_textbox_short">
+                <div class="separator"></div>
+
+                <label class="form_label">Nomor WA</label>
+                <input type="text" name="phone_number" class="form_textbox_short">
+                <div class="separator"></div>
+
+                <label class="form_label">Departemen</label>
+                <input type="text" name="departemen" class="form_textbox_short">
+                <div class="separator"></div>
+
+                <label class="form_label">UKM</label>
+                <select name="text" name="ukm" class="form_textbox_short">
+                    <option value="">Choose Option</option>
+                    <option value="1">Olahraga</option>
+                    <option value="2">Bela Diri</option>
+                    <option value="3">Seni</option>
+                    <option value="4">Khusus</option>
+                    <option value="5">Tim Riset</option>
+                </select>
+                <div class="separator"></div>
+                
+                <label class="form_label_horizontal">
+                    Apakah kamu mahasiswa angkatan 2025?
+                </label>
+
+                <ul class="form_radio_horizontal">
+                    <li>
+                        <input type="radio" name="is_existing" value="yes" checked>
+
+                    <li class="item_text">Yes</li>
+                    <li>
+                        <input type="radio" name="is_existing" value="no">
+
+                    </li>
+                    </li class="item_text">No</li>
+                </ul>
+
+                <div class="separator"></div>
+                <input type="button" value="KIRIM" class="form_button_red">
+            </form>    
+        </div>
+    </div> 
+</body>
+</html>
